@@ -1,0 +1,100 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "Roboto",
+      "role": "body"
+    }
+  ],
+  "colors": {
+    "primary": "#6C757D",
+    "accent": "#FF0606",
+    "background": "#FFFFFF",
+    "textPrimary": "#333333",
+    "link": "#FF0606"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Roboto",
+      "heading": "Roboto"
+    },
+    "fontStacks": {
+      "heading": [
+        "Roboto"
+      ],
+      "body": [
+        "Roboto"
+      ],
+      "paragraph": [
+        "Roboto"
+      ]
+    },
+    "fontSizes": {
+      "h1": "14px",
+      "h2": "32px",
+      "body": "14px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "4px"
+  },
+  "components": {
+    "input": {
+      "borderColor": "#CCCCCC",
+      "borderRadius": "4px"
+    },
+    "buttonPrimary": {
+      "background": "#FF0606",
+      "textColor": "#FFFFFF",
+      "borderRadius": "0px",
+      "shadow": "none"
+    },
+    "buttonSecondary": {
+      "background": "#F7F7F7",
+      "textColor": "#010101",
+      "borderRadius": "0px",
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "https://mdcomputers.in/image/catalog/Logo/08-03-25/mdcomputers-logo-08.png",
+    "favicon": "https://mdcomputers.in/image/catalog/Logo/ico/mdicot.ico",
+    "ogImage": "https://mdcomputers.in/image/catalog/Logo/08-03-25/mdcomputers-logo-08.png"
+  },
+  "__framework_hints": [
+    "bootstrap"
+  ],
+  "__llm_logo_reasoning": {
+    "selectedIndex": 0,
+    "reasoning": "Logo #0 visually represents the brand name 'MDComputers.in' and is located in the header, linking to the homepage, making it the main brand logo.",
+    "confidence": 0.98
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": 0,
+      "text": "Search",
+      "reasoning": "Button #0 has a vibrant red/orange background (#FF0606), which is the brand color, and is action-oriented with the text 'Search'. This makes it the primary CTA button."
+    },
+    "secondary": {
+      "index": 1,
+      "text": "Items (0)\n        \n          /\n        \n        \n          ₹0",
+      "reasoning": "Button #1 has a light background (#F7F7F7) and is less prominent, making it suitable as a secondary button. It provides additional information rather than a direct call to action."
+    },
+    "confidence": 0.95
+  },
+  "personality": {
+    "tone": "professional",
+    "energy": "medium",
+    "targetAudience": "tech-savvy consumers and businesses looking for computer hardware"
+  },
+  "designSystem": {
+    "framework": "bootstrap",
+    "componentLibrary": null
+  },
+  "confidence": {
+    "buttons": 0.95,
+    "colors": 0.9,
+    "overall": 0.925
+  }
+}
